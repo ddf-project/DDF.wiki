@@ -14,5 +14,5 @@ Welcome to the DDF wiki!
 * File bug and feature request here:
 
 ## For developers:
-* How to contribute: http://ddf.io/design.html
-* Architecture blog: 
+* How to contribute:http://adatao.com/forms/ddf.html
+* Architecture blog: http://ddf.io/design.html
