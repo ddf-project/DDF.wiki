@@ -7,7 +7,7 @@ Welcome to the DDF wiki!
 ## Get started:
 * Installation guide: http://ddf.io/tutorial.html 
 * Documentation for User
-* FAQ
+* FAQ: https://github.com/ddf-project/DDF/wiki/FAQ 
 
 ## Get help:
 * Ask question here: https://groups.google.com/forum/#!forum/ddf-project
