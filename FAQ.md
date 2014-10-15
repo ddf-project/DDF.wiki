@@ -1,14 +1,21 @@
 1.Q: How do I fix OutOfMemory while building DDF ? 
+
 A: DDF uses maven to build project, you can set MAVEN memory to higher values, for example: export MAVEN_OPTS=-XX:MaxPermSize=128m
 
 2. Q: How to fix ClassNotFound exception while using R-DDF ? 
+
 A: R-DDF use rJava to invoke DDF Java class, make sure you're using Java 1.7, R 3.x and you have installed rJava. This error happens mostly on MacOS X. 
 
 - First you need to set JAVA PATH properly, in Mac it looks something like this
+```sh
 JAVA_LD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server JAVA_LIBS='-L/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server -ljvm' JAVA_CPPFLAGS='-I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include -I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include/darwin'
+```
 
-- Secondly R CMD javareconf -e
-- Then export DYLD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server/
+- Secondly ```sh R CMD javareconf -e ```
+- Then export 
+```sh
+DYLD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server/
+```
 
 3. Q: I have this error while running R CMD javareconf -e
 make: llvm-gcc-4.2: No such file or directory
