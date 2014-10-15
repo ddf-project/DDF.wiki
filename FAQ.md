@@ -30,14 +30,17 @@ A: Apple and Oracle do not support Java 1.7 out of the box, you need to install 
 
 5.Q: I have this error JAVA_HOME is not set properly, how to fix that ?
 
-A: You need to set JAVA_HOME properly, for example: export JAVA_HOME=`/usr/libexec/java_home` 
+A: You need to set JAVA_HOME properly, for example: ```sh export JAVA_HOME=`/usr/libexec/java_home` ```
 
 6.Q: I saw this error message "You must build DDF's Java core and spark package firstly" 
+
 A: You need to run ```bin/run-once.sh``` successfully. 
 
 7.Q: How can I install rJava ?
+
 A: in R, run ```R install.packages("rJava") ```
 
 8.Q: I have this error while installing rJava "unable to load shared object '/Library/Frameworks/R.framework/Resources/modules//R_X11.so'"
+
 A:  
 
