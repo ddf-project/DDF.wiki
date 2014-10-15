@@ -8,7 +8,10 @@ A: R-DDF use rJava to invoke DDF Java class, make sure you're using Java 1.7, R 
 
 - First you need to set JAVA PATH properly, in Mac it looks something like this
 ```sh
-JAVA_LD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server JAVA_LIBS='-L/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server -ljvm' JAVA_CPPFLAGS='-I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include -I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include/darwin'
+JAVA_LD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server
+ JAVA_LIBS='-L/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/jre/lib/server -ljvm' 
+
+JAVA_CPPFLAGS='-I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include -I/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Home/include/darwin'
 ```
 
 - Secondly ```sh R CMD javareconf -e ```
@@ -19,6 +22,7 @@ DYLD_LIBRARY_PATH=/Library/Java/JavaVirtualMachines/jdk1.7.0_67.jdk/Contents/Hom
 
 3. Q: I have this error while running R CMD javareconf -e
 make: llvm-gcc-4.2: No such file or directory
+
 A: This error occurs mostly on MacOSX. It happens because you can't install rJava. Please follow this [instruction](http://stackoverflow.com/questions/19533220/cannot-install-r-package-from-source-in-mac-osx-maverick)
 
 4. Q: I don't have Java on my machine, how to install Java 7 on Mac ? 
@@ -31,7 +35,7 @@ A: You need to set JAVA_HOME properly, for example: export JAVA_HOME=`/usr/libex
 A: You need to run ```bin/run-once.sh``` successfully. 
 
 7. Q: How can I install rJava ?
-A: in R, run install.packages("rJava") 
+A: in R, run ```R install.packages("rJava") ```
 
 8. Q: I have this error while installing rJava "unable to load shared object '/Library/Frameworks/R.framework/Resources/modules//R_X11.so'"
 A:  
